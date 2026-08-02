@@ -123,13 +123,14 @@
 
   /* Skool communities grid */
   .skool-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:56px}
-  .skool-card{display:flex;flex-direction:column;gap:22px;border:1px solid var(--w10);border-radius:16px;padding:28px;text-decoration:none;color:inherit;transition:border-color .3s var(--ease-standard),transform .3s var(--ease-standard)}
+  .skool-card{display:flex;flex-direction:column;border:1px solid var(--w10);border-radius:16px;overflow:hidden;text-decoration:none;color:inherit;transition:border-color .3s var(--ease-standard),transform .3s var(--ease-standard)}
   .skool-card:hover{border-color:rgba(255,255,255,.2);transform:translateY(-3px)}
-  .skool-top{display:flex;align-items:center;gap:16px}
-  .skool-logo{width:56px;height:56px;border-radius:14px;object-fit:cover;background:var(--black-base);border:1px solid var(--w10);flex:none;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:600;color:var(--w40)}
-  .skool-name{font-size:19px;font-weight:600;line-height:1.2}
-  .skool-meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}
-  .skool-pill{font-size:14px;font-weight:500;color:var(--w60);border:1px solid var(--w10);border-radius:999px;padding:6px 14px}
+  .skool-cover{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:var(--black-base)}
+  .skool-body{padding:0 24px 26px;display:flex;flex-direction:column;gap:14px;flex:1}
+  .skool-logo{width:56px;height:56px;border-radius:14px;object-fit:cover;background:var(--black-base);border:3px solid var(--black-100);margin-top:-30px;position:relative;flex:none}
+  .skool-name{font-size:18px;font-weight:600;line-height:1.25}
+  .skool-meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
+  .skool-pill{font-size:13px;font-weight:500;color:var(--w60);border:1px solid var(--w10);border-radius:999px;padding:6px 13px}
   .skool-pill.price{color:var(--white);border-color:rgba(111,26,28,.55);background:rgba(111,26,28,.18)}
   .skool-link{font-size:14px;font-weight:600;color:#c98a8b}
   @media (max-width:991px){.skool-grid{grid-template-columns:repeat(2,1fr)}}
@@ -236,42 +237,90 @@
     </div>
     <div class="skool-grid">
       <!--
-        PARA EDITAR CADA COMUNIDADE: preenche href (link Skool), o logo
-        (troca a <div class="skool-logo"> por <img class="skool-logo" src="URL" alt="Nome">),
-        o nome, o nº de membros e o preço. Duplica um cartão para adicionar mais.
+        PARA EDITAR: cada cartão é uma comunidade. Preenche href (link Skool),
+        skool-cover (imagem de capa), skool-logo (ícone), nome, membros e preço.
+        Duplica um cartão para adicionar; membros/preços são snapshots do Skool.
       -->
-      <a class="skool-card reveal" href="#" target="_blank" rel="noopener">
-        <div class="skool-top">
-          <div class="skool-logo">1</div>
-          <div class="skool-name">Comunidade exemplo</div>
+      <a class="skool-card reveal" href="https://www.skool.com/claudecodeclub" target="_blank" rel="noopener">
+        <img class="skool-cover" loading="lazy" alt="" src="https://assets.skool.com/f/ef2ee11d0f534142a7baeafcea5d8a0f/f44ce8fee1c6439eb9de5f722f95d97f84847364f9d74f4badb39130612d81b2-md.jpg">
+        <div class="skool-body">
+          <img class="skool-logo" loading="lazy" alt="Claude Code Club" src="https://assets.skool.com/f/6f399840421f49e0afed0a2b13760c8b/10a7048454e34be28acd0914b2a2c5042695c3e8be9444ffb60bd4d1ab5dd003-sm.jpg">
+          <div class="skool-name">Claude Code Club</div>
+          <div class="skool-meta"><span class="skool-pill">7.900 membros</span><span class="skool-pill price">$9/mês</span></div>
+          <div class="skool-link">Ver comunidade →</div>
         </div>
-        <div class="skool-meta">
-          <span class="skool-pill">— membros</span>
-          <span class="skool-pill price">€—/mês</span>
-        </div>
-        <div class="skool-link">Ver comunidade →</div>
       </a>
-      <a class="skool-card reveal" href="#" target="_blank" rel="noopener">
-        <div class="skool-top">
-          <div class="skool-logo">2</div>
-          <div class="skool-name">Comunidade exemplo</div>
+      <a class="skool-card reveal" href="https://www.skool.com/stndrd" target="_blank" rel="noopener">
+        <img class="skool-cover" loading="lazy" alt="" src="https://assets.skool.com/f/9c54077a756a46d4bf146fe7c96d3d97/d365eb3069914544b1ca622e98a2199bdc1d004ea4764d6da80f8a1078c450c3-md.jpg">
+        <div class="skool-body">
+          <img class="skool-logo" loading="lazy" alt="Set The Standard" src="https://assets.skool.com/f/46f43ebbb84e40d997cdaad6559df303/39e8c93414724ceda6ceae0c39412a85aa452fcc038347dcbb65df9a92a681be-sm.jpg">
+          <div class="skool-name">Set The Standard</div>
+          <div class="skool-meta"><span class="skool-pill">2.700 membros</span><span class="skool-pill price">$10/mês</span></div>
+          <div class="skool-link">Ver comunidade →</div>
         </div>
-        <div class="skool-meta">
-          <span class="skool-pill">— membros</span>
-          <span class="skool-pill price">€—/mês</span>
-        </div>
-        <div class="skool-link">Ver comunidade →</div>
       </a>
-      <a class="skool-card reveal" href="#" target="_blank" rel="noopener">
-        <div class="skool-top">
-          <div class="skool-logo">3</div>
-          <div class="skool-name">Comunidade exemplo</div>
+      <a class="skool-card reveal" href="https://www.skool.com/tutorials-lite" target="_blank" rel="noopener">
+        <img class="skool-cover" loading="lazy" alt="" src="https://assets.skool.com/f/01ef1c2de01b4fcdb2bd8e8507981946/0a3fad0710564ca5b04b67a3ff8cb0b0157bef2d4da14878a390c7c454d8f1ff-md.jpg">
+        <div class="skool-body">
+          <img class="skool-logo" loading="lazy" alt="THE BLUEPRINT" src="https://assets.skool.com/f/c23566abe8bb4cd0b49287bcc4819706/4d8f21a479ec481bbaac36e0b9ceca1e3df7f0dac4824e56bec876f7826a0ecb-sm.jpg">
+          <div class="skool-name">THE BLUEPRINT</div>
+          <div class="skool-meta"><span class="skool-pill">1.400 membros</span><span class="skool-pill price">$9/mês</span></div>
+          <div class="skool-link">Ver comunidade →</div>
         </div>
-        <div class="skool-meta">
-          <span class="skool-pill">— membros</span>
-          <span class="skool-pill price">€—/mês</span>
+      </a>
+      <a class="skool-card reveal" href="https://www.skool.com/thatpickleballschool" target="_blank" rel="noopener">
+        <img class="skool-cover" loading="lazy" alt="" src="https://assets.skool.com/f/44b2fb4fbc424b16b63d61010ec229b5/dc7dcaa0bcf7483897dbc41e53e533b93d2a8bec093740d1bef2eb9cfeb2e1cc-md.jpg">
+        <div class="skool-body">
+          <img class="skool-logo" loading="lazy" alt="That Pickleball School" src="https://assets.skool.com/f/841795c5a39f42598ad61c1d7951d199/aee930d64d304dfab2ac1d2a01d9278d6d7af3d8421641bcba8efd15baa48bcf-sm.jpg">
+          <div class="skool-name">That Pickleball School</div>
+          <div class="skool-meta"><span class="skool-pill">1.200 membros</span><span class="skool-pill price">$49/mês</span></div>
+          <div class="skool-link">Ver comunidade →</div>
         </div>
-        <div class="skool-link">Ver comunidade →</div>
+      </a>
+      <a class="skool-card reveal" href="https://www.skool.com/medical-courier" target="_blank" rel="noopener">
+        <img class="skool-cover" loading="lazy" alt="" src="https://assets.skool.com/f/7955991a21a24dc5967faa491fa0f19f/a87d53ae0e19482582564887263c8cf2720a0b258bbb4bb0ad6cfc47ce128e67-md.jpg">
+        <div class="skool-body">
+          <img class="skool-logo" loading="lazy" alt="Medical Courier Hub" src="https://assets.skool.com/f/7955991a21a24dc5967faa491fa0f19f/0cdbda67ece943378721cb90e246e34b62cb57c029b94e87ae311c1bcded6358">
+          <div class="skool-name">Medical Courier Hub</div>
+          <div class="skool-meta"><span class="skool-pill">942 membros</span><span class="skool-pill price">$29/mês</span></div>
+          <div class="skool-link">Ver comunidade →</div>
+        </div>
+      </a>
+      <a class="skool-card reveal" href="https://www.skool.com/paid-to-travel-club-5879" target="_blank" rel="noopener">
+        <img class="skool-cover" loading="lazy" alt="" src="https://assets.skool.com/f/041e164c770142a2b64d3732e19fecd0/723444a823cd41bf9386e66648de5b19bd4809c6c71547d6b59dd8c69051009a-md.jpg">
+        <div class="skool-body">
+          <img class="skool-logo" loading="lazy" alt="Paid To Travel Club" src="https://assets.skool.com/f/3c57246a21b2406a8067bce3f087de28/2171936b26a44747a6bc43201e4f21a8996a9903222e4e16b68f0c5dafe94c67-sm.jpg">
+          <div class="skool-name">Paid To Travel Club</div>
+          <div class="skool-meta"><span class="skool-pill">643 membros</span><span class="skool-pill price">$39/mês</span></div>
+          <div class="skool-link">Ver comunidade →</div>
+        </div>
+      </a>
+      <a class="skool-card reveal" href="https://www.skool.com/flow60" target="_blank" rel="noopener">
+        <img class="skool-cover" loading="lazy" alt="" src="https://assets.skool.com/f/12942f474b4f43cd927c0d3f8da57003/cbc86e8fbdad440ca7ed8e5bcf9f350692101870bf3f4a7eaa89cf41274712eb-md.jpg">
+        <div class="skool-body">
+          <img class="skool-logo" loading="lazy" alt="Mike Chang's Flow60" src="https://assets.skool.com/f/68cc2bf9e2364499a4e2c40ebc765066/b5c29032d7c04075b12b99a5664e3bb1eddd9def21fa411a9fa714147c502952-sm.jpg">
+          <div class="skool-name">Mike Chang's Flow60</div>
+          <div class="skool-meta"><span class="skool-pill">384 membros</span><span class="skool-pill price">$17/mês</span></div>
+          <div class="skool-link">Ver comunidade →</div>
+        </div>
+      </a>
+      <a class="skool-card reveal" href="https://www.skool.com/wealthhackers" target="_blank" rel="noopener">
+        <img class="skool-cover" loading="lazy" alt="" src="https://assets.skool.com/f/231acc9016ea41028c569ec7c16047cf/8ace17a80f044064a9982b60482c3a898b6c3a7c2d5142b99ec36f92cf176848-md.jpg">
+        <div class="skool-body">
+          <img class="skool-logo" loading="lazy" alt="Wealth Hackers" src="https://assets.skool.com/f/af6c22d6aa3e4101aff5e5af6b45bd37/33a36487d9f149f8a3743b46864acf8762b5954cd0854e218665706270d5e8f1-sm.jpg">
+          <div class="skool-name">Wealth Hackers</div>
+          <div class="skool-meta"><span class="skool-pill">166 membros</span><span class="skool-pill price">$37/mês</span></div>
+          <div class="skool-link">Ver comunidade →</div>
+        </div>
+      </a>
+      <a class="skool-card reveal" href="https://www.skool.com/openautomation-collective-6267" target="_blank" rel="noopener">
+        <img class="skool-cover" loading="lazy" alt="" src="https://assets.skool.com/f/69a1317d3fbd41bc83e13121e2e11b7e/ae52ae4fbf0b4e18850364995baaf95766d997f058ff47939bcee7e7c238193f-md.jpg">
+        <div class="skool-body">
+          <img class="skool-logo" loading="lazy" alt="Voice Builders Hub" src="https://assets.skool.com/f/b0427dfe6585409888637fdd7baea6f0/46e1f6431e524480baaabc6355b397861d310c73cdea4342b8f51d54081f7470-sm.jpg">
+          <div class="skool-name">Voice Builders Hub</div>
+          <div class="skool-meta"><span class="skool-pill">89 membros</span><span class="skool-pill price">$49/mês</span></div>
+          <div class="skool-link">Ver comunidade →</div>
+        </div>
       </a>
     </div>
   </div>
