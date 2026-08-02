@@ -69,6 +69,19 @@
   .kicker{text-align:center;font-size:clamp(20px,2.6vw,28px);font-weight:500;margin-top:56px;color:var(--white)}
   .kicker .serif{color:#c98a8b}
 
+  /* Skool communities grid */
+  .skool-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:56px}
+  .skool-card{display:flex;flex-direction:column;gap:22px;border:1px solid var(--w10);border-radius:16px;padding:28px;text-decoration:none;color:inherit;transition:border-color .3s var(--ease-standard),transform .3s var(--ease-standard)}
+  .skool-card:hover{border-color:rgba(255,255,255,.2);transform:translateY(-3px)}
+  .skool-top{display:flex;align-items:center;gap:16px}
+  .skool-logo{width:56px;height:56px;border-radius:14px;object-fit:cover;background:var(--black-base);border:1px solid var(--w10);flex:none;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:600;color:var(--w40)}
+  .skool-name{font-size:19px;font-weight:600;line-height:1.2}
+  .skool-meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}
+  .skool-pill{font-size:14px;font-weight:500;color:var(--w60);border:1px solid var(--w10);border-radius:999px;padding:6px 14px}
+  .skool-pill.price{color:var(--white);border-color:rgba(111,26,28,.55);background:rgba(111,26,28,.18)}
+  .skool-link{font-size:14px;font-weight:600;color:#c98a8b}
+  @media (max-width:991px){.skool-grid{grid-template-columns:repeat(2,1fr)}}
+
   .panel{border:1px solid var(--w10);border-radius:16px;padding:clamp(32px,5vw,64px);margin-top:56px;background:linear-gradient(180deg,rgba(111,26,28,.10),rgba(111,26,28,0))}
   .checklist{list-style:none;margin:32px 0 0;display:grid;gap:16px;max-width:620px}
   .checklist li{display:flex;gap:14px;font-size:clamp(16px,1.9vw,18px);color:rgba(255,255,255,.82)}
@@ -89,6 +102,7 @@
     .hero{padding:72px 0 20px}
     section{padding:72px 0 10px}
     .cards{grid-template-columns:1fr;margin-top:48px}
+    .skool-grid{grid-template-columns:1fr}
     .video-wrap{margin-top:40px}
     footer{margin-top:72px}
   }
@@ -146,6 +160,57 @@
       </div>
     </div>
     <p class="kicker reveal">Só crescemos quando <span class="serif">tu</span> cresces.</p>
+  </div>
+</section>
+
+<!-- ══ COMUNIDADES SKOOL (prova — exemplos públicos, não clientes) ══ -->
+<section>
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow reveal">O modelo em ação</div>
+      <h2 class="reveal">Comunidades que estão<br>a <span class="serif">faturar</span> no Skool.</h2>
+      <p class="lead reveal">Não são nossos clientes — são exemplos públicos do que uma comunidade bem construída consegue. Membros e preços reais, do próprio Skool.</p>
+    </div>
+    <div class="skool-grid">
+      <!--
+        PARA EDITAR CADA COMUNIDADE: preenche href (link Skool), o logo
+        (troca a <div class="skool-logo"> por <img class="skool-logo" src="URL" alt="Nome">),
+        o nome, o nº de membros e o preço. Duplica um cartão para adicionar mais.
+      -->
+      <a class="skool-card reveal" href="#" target="_blank" rel="noopener">
+        <div class="skool-top">
+          <div class="skool-logo">1</div>
+          <div class="skool-name">Comunidade exemplo</div>
+        </div>
+        <div class="skool-meta">
+          <span class="skool-pill">— membros</span>
+          <span class="skool-pill price">€—/mês</span>
+        </div>
+        <div class="skool-link">Ver comunidade →</div>
+      </a>
+      <a class="skool-card reveal" href="#" target="_blank" rel="noopener">
+        <div class="skool-top">
+          <div class="skool-logo">2</div>
+          <div class="skool-name">Comunidade exemplo</div>
+        </div>
+        <div class="skool-meta">
+          <span class="skool-pill">— membros</span>
+          <span class="skool-pill price">€—/mês</span>
+        </div>
+        <div class="skool-link">Ver comunidade →</div>
+      </a>
+      <a class="skool-card reveal" href="#" target="_blank" rel="noopener">
+        <div class="skool-top">
+          <div class="skool-logo">3</div>
+          <div class="skool-name">Comunidade exemplo</div>
+        </div>
+        <div class="skool-meta">
+          <span class="skool-pill">— membros</span>
+          <span class="skool-pill price">€—/mês</span>
+        </div>
+        <div class="skool-link">Ver comunidade →</div>
+      </a>
+    </div>
   </div>
 </section>
 
