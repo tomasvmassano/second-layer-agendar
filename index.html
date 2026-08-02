@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Second Layer · A tua consultoria</title>
+<meta name="description" content="Vê como transformamos a tua audiência num negócio de verdade — e marca a tua consultoria gratuita com a nossa equipa.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Second Layer · A tua consultoria">
+<meta property="og:description" content="Vê como transformamos a tua audiência num negócio de verdade — e marca a tua consultoria gratuita com a nossa equipa.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://cdn.prod.website-files.com/69673b6ba223b240d5ae8147/697e6cdc82730b0e1a33d871_SecondLayer_Logo.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230A0A0A'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='600' fill='%23FFFFFF' text-anchor='middle'%3ESL%3C/text%3E%3C/svg%3E">
+<!--
+  ══════════════════════════════════════════════════════════════
+  SECOND LAYER · PÁGINA DE CONSULTORIA (versão ADS / LINK-IN-BIO)
+  Esta versão TEM o botão de WhatsApp. A versão para DMs está em /dm.
+
+  PARA CONFIGURAR:
+  1. VÍDEO PRINCIPAL: procura data-vimeo-id="" e cola o ID numérico do Vimeo.
+  2. WHATSAPP: o número/mensagem já estão nos links wa.me abaixo (procura "wa.me").
+  3. PROVA SOCIAL FUTURA: as secções de vídeos do YouTube e casos de estudo
+     estão prontas mais abaixo, comentadas. Descomenta quando tiveres conteúdo.
+  ══════════════════════════════════════════════════════════════
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --black-100:#0A0A0A;
+    --black-base:#1B1D1E;
+    --white:#FFFFFF;
+    --off-white:#FAFAFA;
+    --burgundy:#6F1A1C;
+    --burgundy-hover:#8a2123;
+    --w10:rgba(255,255,255,.10);
+    --w40:rgba(255,255,255,.40);
+    --w60:rgba(255,255,255,.60);
+    --b10:rgba(27,29,30,.10);
+    --b60:rgba(27,29,30,.60);
+    --container-lg:1272px;
+    --container-md:820px;
+    --ease-standard:cubic-bezier(.25,.46,.45,.94);
+    --ease-reveal:cubic-bezier(.16,1,.3,1);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--black-100);
+    color:var(--white);
+    font-family:'Inter Tight',Arial,sans-serif;
+    font-weight:400;
+    font-size:16px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  .serif{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400}
+  .container{max-width:var(--container-lg);margin:0 auto;padding:0 24px}
+  .container-md{max-width:var(--container-md);margin:0 auto;padding:0 24px}
+
+  header{padding:32px 0}
+  header .container{display:flex;align-items:center;justify-content:space-between}
+  header img{height:34px;width:auto;display:block}
+  .header-tag{font-size:14px;color:var(--w60);letter-spacing:1px;text-transform:uppercase}
+
+  .hero{padding:110px 0 40px;text-align:center}
+  section{padding:100px 0 20px}
+
+  .eyebrow{
+    display:inline-block;font-size:14px;font-weight:600;letter-spacing:1px;
+    text-transform:uppercase;color:var(--w60);border:1px solid var(--w10);
+    border-radius:999px;padding:8px 20px;margin-bottom:32px;
+  }
+  h1{font-size:clamp(44px,7.5vw,104px);font-weight:500;line-height:1.03;letter-spacing:-.02em}
+  h2{font-size:clamp(36px,5.5vw,64px);font-weight:500;line-height:1.06;letter-spacing:-.015em}
+  h3{font-size:clamp(26px,3.5vw,40px);font-weight:500;line-height:1.1}
+  .lead{font-size:clamp(17px,2vw,21px);color:var(--w60);max-width:660px;margin:32px auto 0}
+  .section-head{max-width:720px;margin:0 auto;text-align:center}
+
+  /* WhatsApp CTA */
+  .cta-row{margin-top:44px;display:flex;justify-content:center}
+  .btn-wa{
+    display:inline-flex;align-items:center;gap:12px;
+    background:var(--burgundy);color:var(--white);
+    font-size:17px;font-weight:600;letter-spacing:.2px;
+    border-radius:999px;padding:18px 34px;text-decoration:none;
+    transition:background .25s var(--ease-standard),transform .25s var(--ease-standard);
+  }
+  .btn-wa:hover{background:var(--burgundy-hover);transform:translateY(-2px)}
+  .btn-wa svg{width:22px;height:22px;flex:none}
+  .cta-note{margin-top:16px;font-size:14px;color:var(--w40);text-align:center}
+
+  /* Video */
+  .video-wrap{margin:56px auto 0;max-width:920px}
+  .video-slot{
+    position:relative;border:1px solid var(--w10);border-radius:16px;overflow:hidden;
+    aspect-ratio:16/9;background:var(--black-base);
+    transition:border-color .3s var(--ease-standard);
+  }
+  .video-slot:hover{border-color:rgba(255,255,255,.2)}
+  .video-slot iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .video-placeholder{
+    position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;
+    justify-content:center;gap:18px;color:var(--w40);font-size:14px;letter-spacing:1px;text-transform:uppercase;
+  }
+  .video-placeholder .play{width:72px;height:72px;border:1px solid var(--w10);border-radius:999px;display:flex;align-items:center;justify-content:center}
+  .video-placeholder .play::after{content:"";display:block;margin-left:5px;border-left:18px solid var(--w40);border-top:11px solid transparent;border-bottom:11px solid transparent}
+
+  /* How we help */
+  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:64px}
+  .card{
+    border:1px solid var(--w10);border-radius:16px;padding:36px;
+    display:flex;flex-direction:column;gap:14px;
+    transition:border-color .3s var(--ease-standard);
+  }
+  .card:hover{border-color:rgba(255,255,255,.2)}
+  .card .num{font-size:14px;font-weight:600;letter-spacing:1px;color:var(--burgundy)}
+  .card h4{font-size:clamp(21px,2.4vw,26px);font-weight:600;line-height:1.2}
+  .card p{font-size:16px;color:var(--w60)}
+  .kicker{text-align:center;font-size:clamp(20px,2.6vw,28px);font-weight:500;margin-top:56px;color:var(--white)}
+  .kicker .serif{color:#c98a8b}
+
+  /* Consultation */
+  .panel{
+    border:1px solid var(--w10);border-radius:16px;padding:clamp(32px,5vw,64px);
+    margin-top:56px;background:linear-gradient(180deg,rgba(111,26,28,.10),rgba(111,26,28,0));
+  }
+  .checklist{list-style:none;margin:32px 0 0;display:grid;gap:16px;max-width:620px}
+  .checklist li{display:flex;gap:14px;font-size:clamp(16px,1.9vw,18px);color:rgba(255,255,255,.82)}
+  .checklist li::before{content:"";flex:none;margin-top:9px;width:16px;height:16px;border-radius:999px;border:1px solid var(--burgundy);background:radial-gradient(circle at center,var(--burgundy) 0 5px,transparent 6px)}
+
+  /* Closing */
+  .closing{padding:120px 0 40px;text-align:center}
+  .closing img{height:38px;width:auto;margin-bottom:40px;opacity:.9}
+
+  footer{border-top:1px solid var(--w10);padding:40px 0 60px;margin-top:100px}
+  footer .container{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px}
+  footer span{font-size:14px;color:var(--w40)}
+
+  .reveal{opacity:0;transform:translateY(28px);transition:opacity .5s var(--ease-standard),transform .5s var(--ease-standard)}
+  .reveal.in{opacity:1;transform:none}
+
+  @media (max-width:767px){
+    .hero{padding:72px 0 20px}
+    section{padding:72px 0 10px}
+    .cards{grid-template-columns:1fr;margin-top:48px}
+    .video-wrap{margin-top:40px}
+    footer{margin-top:72px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <img src="https://cdn.prod.website-files.com/69673b6ba223b240d5ae8147/697e6cdc82730b0e1a33d871_SecondLayer_Logo.png" alt="Second Layer">
+    <span class="header-tag">Consultoria</span>
+  </div>
+</header>
+
+<!-- ══ HERO ══ -->
+<div class="hero">
+  <div class="container">
+    <div class="eyebrow reveal">Para criadores de conteúdo</div>
+    <h1 class="reveal">Transforma a tua audiência<br>num <span class="serif">negócio</span> a sério.</h1>
+    <p class="lead reveal">Sem te tornares um CEO a tempo inteiro. Somos a equipa que trata dos teus funis, operações e monetização — para tu continuares a fazer o que fazes melhor: criar.</p>
+    <div class="cta-row reveal">
+      <a class="btn-wa" href="https://wa.me/351918138151?text=Ol%C3%A1!%20Vim%20atrav%C3%A9s%20da%20vossa%20p%C3%A1gina%20e%20quero%20marcar%20a%20minha%20consultoria%20gratuita." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.71.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        Marcar a minha consultoria
+      </a>
+    </div>
+    <p class="cta-note reveal">Gratuita e sem compromisso · resposta no mesmo dia</p>
+  </div>
+</div>
+
+<!-- ══ VÍDEO PRINCIPAL ══ -->
+<section>
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow reveal">Vê primeiro isto</div>
+      <h2 class="reveal">Antes de falarmos, vê<br>este <span class="serif">vídeo</span>.</h2>
+      <p class="lead reveal">Em poucos minutos mostramos-te os erros que travam a maioria dos criadores — e exatamente como os resolvemos.</p>
+    </div>
+    <div class="video-wrap reveal">
+      <!-- VÍDEO: cola o ID numérico do Vimeo em data-vimeo-id (ex: 1152952403) -->
+      <div class="video-slot" data-vimeo-id=""><div class="video-placeholder"><div class="play"></div><span>Vídeo em breve</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ COMO TE AJUDAMOS ══ -->
+<section>
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow reveal">O que fazemos por ti</div>
+      <h2 class="reveal">A camada que falta<br>ao teu <span class="serif">negócio</span>.</h2>
+    </div>
+    <div class="cards">
+      <div class="card reveal">
+        <div class="num">01</div>
+        <h4>Monetização</h4>
+        <p>Transformamos seguidores em receita recorrente: produtos digitais, comunidades, coaching e ofertas que vendem sozinhas.</p>
+      </div>
+      <div class="card reveal">
+        <div class="num">02</div>
+        <h4>Funis &amp; Tráfego</h4>
+        <p>Construímos e gerimos os funis e o tráfego pago que trazem vendas previsíveis — não picos de sorte.</p>
+      </div>
+      <div class="card reveal">
+        <div class="num">03</div>
+        <h4>Operações &amp; Backend</h4>
+        <p>Tratamos da infraestrutura, automações e CRM. Deixas de ser o gargalo do teu próprio negócio.</p>
+      </div>
+      <div class="card reveal">
+        <div class="num">04</div>
+        <h4>Estratégia</h4>
+        <p>Um plano de crescimento pensado para ti — não templates genéricos que servem toda a gente e ninguém.</p>
+      </div>
+    </div>
+    <p class="kicker reveal">Só crescemos quando <span class="serif">tu</span> cresces.</p>
+  </div>
+</section>
+
+<!-- ══ A CONSULTORIA ══ -->
+<section>
+  <div class="container-md">
+    <div class="section-head">
+      <div class="eyebrow reveal">A primeira reunião</div>
+      <h2 class="reveal">O que acontece na<br>tua <span class="serif">consultoria</span>.</h2>
+    </div>
+    <div class="panel reveal">
+      <p style="font-size:clamp(17px,2vw,20px);color:rgba(255,255,255,.82)">Analisamos o teu negócio como criador: o que estás a fazer, o que te está a travar, e onde estão as maiores oportunidades que estás a deixar em cima da mesa. Sais com clareza sobre os próximos passos — quer trabalhes connosco ou não.</p>
+      <ul class="checklist">
+        <li>Uma análise honesta da tua operação atual e do teu potencial de monetização.</li>
+        <li>Os erros que te estão a custar receita — e como corrigi-los.</li>
+        <li>Um plano concreto de crescimento com as técnicas que usamos com os nossos criadores.</li>
+      </ul>
+      <div class="cta-row" style="justify-content:flex-start">
+        <a class="btn-wa" href="https://wa.me/351918138151?text=Ol%C3%A1!%20Vim%20atrav%C3%A9s%20da%20vossa%20p%C3%A1gina%20e%20quero%20marcar%20a%20minha%20consultoria%20gratuita." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.71.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Falar com a equipa
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--
+  ══════════════════════════════════════════════════════════════
+  PROVA SOCIAL FUTURA — descomenta cada bloco quando tiveres conteúdo.
+
+  (A) VÍDEOS DO YOUTUBE:
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow reveal">Do nosso canal</div>
+        <h2 class="reveal">Vê estes <span class="serif">vídeos</span>.</h2>
+      </div>
+      <div class="video-wrap reveal">
+        <div class="video-slot" data-youtube-id="COLA_O_ID_AQUI"></div>
+      </div>
+    </div>
+  </section>
+
+  (B) CASOS DE ESTUDO: reutiliza o bloco de "casos" da página resultados
+      (SecondLayer_Landing_Resultados.html) — cartões com cliente, headline e métricas.
+  ══════════════════════════════════════════════════════════════
+-->
+
+<!-- ══ FECHO ══ -->
+<div class="closing">
+  <div class="container-md">
+    <img class="reveal" src="https://cdn.prod.website-files.com/69673b6ba223b240d5ae8147/697e6cdc82730b0e1a33d871_SecondLayer_Logo.png" alt="Second Layer">
+    <h3 class="reveal">Pronto para <span class="serif">crescer</span>?</h3>
+    <div class="cta-row reveal">
+      <a class="btn-wa" href="https://wa.me/351918138151?text=Ol%C3%A1!%20Vim%20atrav%C3%A9s%20da%20vossa%20p%C3%A1gina%20e%20quero%20marcar%20a%20minha%20consultoria%20gratuita." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.71.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        Marcar a minha consultoria
+      </a>
+    </div>
+    <p class="cta-note reveal">Gratuita e sem compromisso · resposta no mesmo dia</p>
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <img src="https://cdn.prod.website-files.com/69673b6ba223b240d5ae8147/697e6cdc82730b0e1a33d871_SecondLayer_Logo.png" alt="Second Layer" style="height:24px;width:auto;opacity:.7">
+    <span>©2026 Second Layer. Todos os direitos reservados.</span>
+  </div>
+</footer>
+
+<script>
+  // Vimeo / YouTube: constrói o iframe quando o slot tem ID preenchido
+  document.querySelectorAll('.video-slot').forEach(function(slot){
+    var vid = (slot.getAttribute('data-vimeo-id') || '').trim();
+    var yt  = (slot.getAttribute('data-youtube-id') || '').trim();
+    var f;
+    if(vid && /^[0-9]+$/.test(vid)){
+      var ph = slot.querySelector('.video-placeholder'); if(ph) ph.remove();
+      f = document.createElement('iframe');
+      f.src = 'https://player.vimeo.com/video/' + vid + '?dnt=1&title=0&byline=0&portrait=0';
+      f.allow = 'autoplay; fullscreen; picture-in-picture'; f.loading = 'lazy';
+      slot.appendChild(f);
+    } else if(yt && /^[A-Za-z0-9_-]{6,}$/.test(yt) && yt !== 'COLA_O_ID_AQUI'){
+      var ph2 = slot.querySelector('.video-placeholder'); if(ph2) ph2.remove();
+      f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + yt;
+      f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+      f.loading = 'lazy'; f.setAttribute('allowfullscreen','');
+      slot.appendChild(f);
+    }
+  });
+
+  // Reveal on scroll
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  },{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+</script>
+
+</body>
+</html>
