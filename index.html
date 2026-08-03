@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Second Layer · A tua consultoria</title>
-<meta name="description" content="Vê como transformamos a tua audiência num negócio de verdade — e marca a tua consultoria gratuita com a nossa equipa.">
+<meta name="description" content="Vê como transformamos a tua audiência num negócio de verdade. Marca a tua consultoria gratuita com a nossa equipa.">
 <meta name="robots" content="noindex, nofollow">
 <meta property="og:title" content="Second Layer · A tua consultoria">
-<meta property="og:description" content="Vê como transformamos a tua audiência num negócio de verdade — e marca a tua consultoria gratuita com a nossa equipa.">
+<meta property="og:description" content="Vê como transformamos a tua audiência num negócio de verdade. Marca a tua consultoria gratuita com a nossa equipa.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://cdn.prod.website-files.com/69673b6ba223b240d5ae8147/697e6cdc82730b0e1a33d871_SecondLayer_Logo.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230A0A0A'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='600' fill='%23FFFFFF' text-anchor='middle'%3ESL%3C/text%3E%3C/svg%3E">
@@ -60,19 +60,17 @@
   .container-md{max-width:var(--container-md);margin:0 auto;padding:0 24px}
 
   header{padding:32px 0}
-  header .container{display:flex;align-items:center;justify-content:space-between}
+  header .container{display:flex;align-items:center;justify-content:center}
   header img{height:34px;width:auto;display:block}
-  .header-tag{font-size:14px;color:var(--w60);letter-spacing:1px;text-transform:uppercase}
 
   .hero{padding:80px 0 40px;text-align:center}
   section{padding:100px 0 20px}
 
   .eyebrow{
     display:inline-block;font-size:14px;font-weight:600;letter-spacing:1px;
-    text-transform:uppercase;color:var(--w60);border:1px solid var(--w10);
-    border-radius:999px;padding:8px 20px;margin-bottom:32px;
+    text-transform:uppercase;color:var(--w60);margin-bottom:24px;
   }
-  h1{font-size:clamp(44px,7.5vw,104px);font-weight:500;line-height:1.03;letter-spacing:-.02em}
+  h1{font-size:clamp(40px,6.6vw,88px);font-weight:500;line-height:1.04;letter-spacing:-.02em}
   h2{font-size:clamp(36px,5.5vw,64px);font-weight:500;line-height:1.06;letter-spacing:-.015em}
   h3{font-size:clamp(26px,3.5vw,40px);font-weight:500;line-height:1.1}
   .lead{font-size:clamp(17px,2vw,21px);color:var(--w60);max-width:660px;margin:32px auto 0}
@@ -90,6 +88,12 @@
   .btn-wa:hover{background:var(--burgundy-hover);transform:translateY(-2px)}
   .btn-wa svg{width:22px;height:22px;flex:none}
   .cta-note{margin-top:16px;font-size:14px;color:var(--w40);text-align:center}
+
+  /* Fixed footer CTA (always visible) */
+  body{padding-bottom:96px}
+  .sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;justify-content:center;padding:14px 20px;background:rgba(10,10,10,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--w10)}
+  .sticky-cta .btn-wa{box-shadow:0 10px 34px rgba(0,0,0,.45)}
+  @media (max-width:767px){.sticky-cta .btn-wa{width:100%;justify-content:center}}
 
   /* Video */
   .video-wrap{margin:56px auto 0;max-width:920px}
@@ -170,16 +174,14 @@
 <header>
   <div class="container">
     <img src="https://cdn.prod.website-files.com/69673b6ba223b240d5ae8147/697e6cdc82730b0e1a33d871_SecondLayer_Logo.png" alt="Second Layer">
-    <span class="header-tag">Consultoria</span>
   </div>
 </header>
 
 <!-- ══ HERO ══ -->
 <div class="hero">
   <div class="container">
-    <div class="eyebrow reveal">Para criadores de conteúdo</div>
     <h1 class="reveal">Transforma a tua audiência<br>num <span class="serif">negócio</span> a sério.</h1>
-    <p class="lead reveal">Sem te tornares um CEO a tempo inteiro. Somos a equipa que trata dos teus funis, operações e monetização — para tu continuares a fazer o que fazes melhor: criar.</p>
+    <p class="lead reveal">Sem te tornares um CEO a tempo inteiro. Somos a equipa que trata dos teus funis, operações e monetização, para tu continuares a fazer o que fazes melhor: criar.</p>
     <div class="video-wrap reveal">
       <!-- VÍDEO: cola o ID numérico do Vimeo em data-vimeo-id (ex: 1152952403) -->
       <div class="video-slot" data-vimeo-id=""><div class="video-placeholder"><div class="play"></div><span>Vídeo em breve</span></div></div>
@@ -210,7 +212,7 @@
       <div class="card reveal">
         <div class="num">02</div>
         <h4>Funis &amp; Tráfego</h4>
-        <p>Construímos e gerimos os funis e o tráfego pago que trazem vendas previsíveis — não picos de sorte.</p>
+        <p>Construímos e gerimos os funis e o tráfego pago que trazem vendas previsíveis, não picos de sorte.</p>
       </div>
       <div class="card reveal">
         <div class="num">03</div>
@@ -220,7 +222,7 @@
       <div class="card reveal">
         <div class="num">04</div>
         <h4>Estratégia</h4>
-        <p>Um plano de crescimento pensado para ti — não templates genéricos que servem toda a gente e ninguém.</p>
+        <p>Um plano de crescimento pensado para ti, não templates genéricos que servem toda a gente e ninguém.</p>
       </div>
     </div>
     <p class="kicker reveal">Só crescemos quando <span class="serif">tu</span> cresces.</p>
@@ -233,7 +235,7 @@
     <div class="section-head">
       <div class="eyebrow reveal">O modelo em ação</div>
       <h2 class="reveal">Comunidades que estão<br>a <span class="serif">faturar</span> no Skool.</h2>
-      <p class="lead reveal">Não são nossos clientes — são exemplos públicos do que uma comunidade bem construída consegue. Membros e preços reais, do próprio Skool.</p>
+      <p class="lead reveal">Não são nossos clientes, são exemplos públicos do que uma comunidade bem construída consegue. Membros e preços reais, do próprio Skool.</p>
     </div>
     <div class="skool-grid">
       <!--
@@ -334,10 +336,10 @@
       <h2 class="reveal">O que acontece na<br>tua <span class="serif">consultoria</span>.</h2>
     </div>
     <div class="panel reveal">
-      <p style="font-size:clamp(17px,2vw,20px);color:rgba(255,255,255,.82)">Analisamos o teu negócio como criador: o que estás a fazer, o que te está a travar, e onde estão as maiores oportunidades que estás a deixar em cima da mesa. Sais com clareza sobre os próximos passos — quer trabalhes connosco ou não.</p>
+      <p style="font-size:clamp(17px,2vw,20px);color:rgba(255,255,255,.82)">Analisamos o teu negócio como criador: o que estás a fazer, o que te está a travar, e onde estão as maiores oportunidades que estás a deixar em cima da mesa. Sais com clareza sobre os próximos passos, quer trabalhes connosco ou não.</p>
       <ul class="checklist">
         <li>Uma análise honesta da tua operação atual e do teu potencial de monetização.</li>
-        <li>Os erros que te estão a custar receita — e como corrigi-los.</li>
+        <li>Os erros que te estão a custar receita e como corrigi-los.</li>
         <li>Um plano concreto de crescimento com as técnicas que usamos com os nossos criadores.</li>
       </ul>
       <div class="cta-row" style="justify-content:flex-start">
@@ -393,6 +395,14 @@
     <span>©2026 Second Layer. Todos os direitos reservados.</span>
   </div>
 </footer>
+
+<!-- ══ BOTÃO FIXO (sempre visível ao fundo) ══ -->
+<div class="sticky-cta">
+  <a class="btn-wa" href="https://wa.me/351918138151?text=Ol%C3%A1!%20Vim%20atrav%C3%A9s%20da%20vossa%20p%C3%A1gina%20e%20quero%20marcar%20a%20minha%20consultoria%20gratuita." target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.71.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+    Marcar a minha consultoria
+  </a>
+</div>
 
 <script>
   // Vimeo / YouTube: constrói o iframe quando o slot tem ID preenchido
